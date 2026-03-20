@@ -1,0 +1,22 @@
+.container {
+  padding: 30px;
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #cc0000;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.listaCards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
